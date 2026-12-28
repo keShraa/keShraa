@@ -1,6 +1,4 @@
-### Hi there 👋
-
-I'm a **Software Engineer** working with **React Native**, **React** and **Ruby on Rails**. I love working on both sides: building **APIs** and the **mobile apps** that consume them, all the way to a **finished product**.
+👋 I love working on both sides: building **APIs** and the **mobile apps** that consume them, all the way to a **finished product**.
 
 #### 💼 [Pennylane](https://www.pennylane.com/fr/careers) (since 2022)
 
