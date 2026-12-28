@@ -11,4 +11,4 @@ A mobile app that helps people prevent and relieve **back pain**, with **1,000+ 
 
 #### 🤖 Lately
 
-Exploring **AI coding agents** and building my own setup for **Claude Code** and **OpenCode**.
+Exploring **AI coding agents** and building my own setup for **Claude Code**, **OpenCode** and **Herdr**.
